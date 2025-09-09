@@ -1,0 +1,41 @@
+[
+  {
+    "category_name": "Geographic",
+    "questions": [
+      "What city is the university located in?",
+      "What state is the university located in?"
+    ]
+  },
+  {
+    "category_name": "Admissions",
+    "questions": [
+      "What are the entry requirements for this course?",
+      "Are standardized test scores required?",
+      "What are the application deadlines?"
+    ]
+  },
+  {
+    "category_name": "Program",
+    "questions": [
+      "What is the duration of the program?",
+      "Is part-time or online study available?",
+      "What are the core courses in the curriculum?"
+    ]
+  },
+  {
+    "category_name": "Costs & Aid",
+    "questions": [
+      "What is the tuition for this program?",
+      "Are there scholarship opportunities available?",
+      "Is financial aid available to international students?"
+    ]
+  },
+  {
+    "category_name": "Career",
+    "questions": [
+      "What are typical career outcomes for graduates?",
+      "Is there an internship or co-op component?",
+      "What is the employment rate after graduation?"
+    ]
+  }
+]

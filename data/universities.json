@@ -1,0 +1,42 @@
+[
+  {
+    "web_pages": ["http://www.clpccd.edu/"],
+    "name": "Chabot-Las Positas Community College District",
+    "alpha_two_code": "US",
+    "state-province": null,
+    "domains": ["clpccd.edu"],
+    "country": "United States"
+  },
+  {
+    "web_pages": ["https://www.stanford.edu/"],
+    "name": "Stanford University",
+    "alpha_two_code": "US",
+    "state-province": "California",
+    "domains": ["stanford.edu"],
+    "country": "United States"
+  },
+  {
+    "web_pages": ["https://web.mit.edu/"],
+    "name": "Massachusetts Institute of Technology",
+    "alpha_two_code": "US",
+    "state-province": "Massachusetts",
+    "domains": ["mit.edu"],
+    "country": "United States"
+  },
+  {
+    "web_pages": ["https://www.harvard.edu/"],
+    "name": "Harvard University",
+    "alpha_two_code": "US",
+    "state-province": "Massachusetts",
+    "domains": ["harvard.edu"],
+    "country": "United States"
+  },
+  {
+    "web_pages": ["https://www.ox.ac.uk/"],
+    "name": "University of Oxford",
+    "alpha_two_code": "GB",
+    "state-province": null,
+    "domains": ["ox.ac.uk"],
+    "country": "United Kingdom"
+  }
+]

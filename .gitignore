@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Output
+dist/
+build/
+
+# Python
+__pycache__/
+.venv/
+
+# OS
+.DS_Store
+
+# Env
+.env
