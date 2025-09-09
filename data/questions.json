@@ -1,41 +1,214 @@
-[
-  {
-    "category_name": "Geographic",
-    "questions": [
-      "What city is the university located in?",
-      "What state is the university located in?"
-    ]
-  },
-  {
-    "category_name": "Admissions",
-    "questions": [
-      "What are the entry requirements for this course?",
-      "Are standardized test scores required?",
-      "What are the application deadlines?"
-    ]
-  },
-  {
-    "category_name": "Program",
-    "questions": [
-      "What is the duration of the program?",
-      "Is part-time or online study available?",
-      "What are the core courses in the curriculum?"
-    ]
-  },
-  {
-    "category_name": "Costs & Aid",
-    "questions": [
-      "What is the tuition for this program?",
-      "Are there scholarship opportunities available?",
-      "Is financial aid available to international students?"
-    ]
-  },
-  {
-    "category_name": "Career",
-    "questions": [
-      "What are typical career outcomes for graduates?",
-      "Is there an internship or co-op component?",
-      "What is the employment rate after graduation?"
-    ]
-  }
-]
+{
+  "categories": [
+    {
+      "category_name": "University Information",
+      "questions": [
+        "What's the university ranking in the US?",
+        "What's the university ranking globally?",
+        "What's the university website?",
+        "What colleges and schools does the university have?",
+        "What Master's programs does the university have?",
+        "What PhD programs does the university have?",
+        "Does the university require any prior degree for applying?",
+        "Does the university have any GPA requirements for applying?",
+        "Does the university have any coursework required for applying?"
+      ]
+    },
+    {
+      "category_name": "Program Specifics",
+      "questions": [
+        "Does it have an [Course_Name] course?",
+        "What's the URL for applying for this course?",
+        "Is there a direct email to the admissions for applying for this course?",
+        "Does applying for an [Course_Name] require any previous work experience?",
+        "What are the specializations or concentrations offered within the [Course_Name] program?",
+        "What is the duration of the [Course_Name] program (full-time, part-time, executive)?",
+        "Is there an option for an accelerated [Course_Name] program?",
+        "What is the curriculum structure (core courses, electives, experiential learning)?",
+        "What is the average class size in the [Course_Name] program?",
+        "Are there opportunities for international exchange or study abroad as part of the [Course_Name] program?",
+        "Does the program offer dual degrees (e.g., [Course_Name]/JD, [Course_Name]/MPH)?",
+        "Are there any unique program features (e.g., cohort learning, leadership labs, entrepreneurship centers)?"
+      ]
+    },
+    {
+      "category_name": "Program Reputation and Rankings",
+      "questions": [
+        "How is the [Course_Name] program ranked nationally and internationally?",
+        "What do current students and alumni say about their experiences?"
+      ]
+    },
+    {
+      "category_name": "English proficiency requirement",
+      "questions": [
+        "What's the minimum TOEFL score required?",
+        "What's the minimum IELTS score required?",
+        "What's the minimum GMAT score required?",
+        "What's the minimum GRE score required?",
+        "Is taking the GMAT or GRE necessary for applying?",
+        "My TOEFL just expired. Can I take the test again during my application process?"
+      ]
+    },
+    {
+      "category_name": "Deadlines",
+      "questions": [
+        "When is the admission panel open to apply for Spring 2026?",
+        "What's the admission deadline for Spring 2026?"
+      ]
+    },
+    {
+      "category_name": "Visa Sponsorship",
+      "questions": [
+        "Does the university have a Visa Sponsorship program?",
+        "Does the Visa Sponsorship program include my wife/husband?"
+      ]
+    },
+    {
+      "category_name": "Diversity and Inclusion",
+      "questions": [
+        "What percentage of [Course_Name] students are international students?",
+        "What is the gender ratio in the [Course_Name] program?",
+        "Are there any clubs or organizations specifically for international students?",
+        "Are there resources or support services for underrepresented groups in the [Course_Name] program?"
+      ]
+    },
+    {
+      "category_name": "Costs",
+      "questions": [
+        "What's the tuition fee for an [Course_Name] course?",
+        "What's the application fee?",
+        "Does it have an application fee waiver?",
+        "Does the university have a financial aid program?",
+        "What's the URL for applying for the financial aid program of the university?",
+        "What are the regulations for financial aid?"
+      ]
+    },
+    {
+      "category_name": "Fundings",
+      "questions": [
+        "Does the university have a scholarship program?",
+        "What's the URL for applying for the scholarship program of the university?",
+        "What are the regulations for the scholarship program?",
+        "Does the university have a fellowship program?",
+        "What's the URL for applying for the fellowship program of the university?",
+        "What are the regulations for the fellowship program?",
+        "Does the university have an assistantship program?",
+        "What's the URL for applying for the assistantship program of the university?",
+        "What are the regulations for the assistantship program?",
+        "Does the university have a grant program?",
+        "What's the URL for applying for the grant program of the university?",
+        "What are the regulations for the grant program?",
+        "Is a research assistant and teaching assistant position available while studying?",
+        "How much is paid for RA or TA positions?"
+      ]
+    },
+    {
+      "category_name": "Working while Studying",
+      "questions": [
+        "Does the university permit working while studying?",
+        "What are the regulations for working while studying?",
+        "How many hours per week are allowed to work while studying?"
+      ]
+    },
+    {
+      "category_name": "Housing",
+      "questions": [
+        "Does the university have a housing program for [Course_Name] students?",
+        "How much does it cost to use the university's housing program?"
+      ]
+    },
+    {
+      "category_name": "Career Services and Outcomes",
+      "questions": [
+        "What career services are available for [Course_Name] students?",
+        "What is the employment rate of [Course_Name] graduates within 3 months of graduation?",
+        "What is the average salary of this university's [Course_Name] graduates?",
+        "What companies actively recruit from this university's [Course_Name] program?",
+        "Are there internship opportunities included in the [Course_Name] program?",
+        "Does the university provide support for entrepreneurial ventures?"
+      ]
+    },
+    {
+      "category_name": "Networking and Alumni",
+      "questions": [
+        "What is the size and reach of the university's [Course_Name] alumni network?",
+        "Are there mentorship programs with alumni for current students?",
+        "How active is the alumni network in terms of events, workshops, and networking opportunities?",
+        "Are there opportunities for students to engage with the local community or participate in social impact projects?"
+      ]
+    },
+    {
+      "category_name": "Technology and Innovation",
+      "questions": [
+        "Does the program offer access to innovative technologies or labs relevant to business education?",
+        "Are there opportunities to work with startups or on technology-focused projects?"
+      ]
+    },
+    {
+      "category_name": "Academic Support and Facilities",
+      "questions": [
+        "What academic support services are available (e.g., tutoring, writing centers)?",
+        "What are the technological and library resources available to [Course_Name] students?",
+        "Are there dedicated study spaces or collaboration rooms for [Course_Name] students?"
+      ]
+    },
+    {
+      "category_name": "Health and Wellness",
+      "questions": [
+        "What health services are available for [Course_Name] students?",
+        "Are there any wellness programs or mental health resources available to students?",
+        "Is health insurance mandatory for international students, and what is the cost?"
+      ]
+    },
+    {
+      "category_name": "Student Life",
+      "questions": [
+        "What extracurricular activities are available to [Course_Name] students?",
+        "Are there student organizations or clubs specifically for [Course_Name] students?",
+        "Are there any cultural events or activities for international students?"
+      ]
+    },
+    {
+      "category_name": "Practical Logistics",
+      "questions": [
+        "What is the cost of living in the city where the university is located?",
+        "What are the transportation options available for students (on-campus and off-campus)?",
+        "Are there facilities for family accommodation if you are bringing your spouse or children?"
+      ]
+    },
+    {
+      "category_name": "Post-Graduation Considerations",
+      "questions": [
+        "What are the visa options for international students after graduation?",
+        "Are there any post-completion employment support programs?"
+      ]
+    },
+    {
+      "category_name": "Geographic",
+      "questions": [
+        "What city is the university located in?",
+        "What state is the university located in?",
+        "How is the weather in the city where the university is located?",
+        "What is the temperature in the city where the university is located?",
+        "What are the geographical features of the area the university is located in?",
+        "What are the natural hazards of the area the university is located?",
+        "What are the demographics in the city where the university is located?",
+        "How is the food and cuisine in the city where the university is located?",
+        "How are music and art in the city where the university is located?"
+      ]
+    },
+    {
+      "category_name": "Lifestyle & Cost of Living",
+      "questions": [
+        "What is the normal monthly cost of grocery shopping for a normal life?",
+        "What is the normal monthly cost of transportation for a normal life?",
+        "What is the average cost of living in a normal 2-bedroom house in the city where the university is located?",
+        "What is the average cost of living in a normal 2-bedroom apartment in the city where the university is located?",
+        "What is the average cost of living in an on-campus home in the city where the university is located?",
+        "What is the average household income for a family of 2 in the city where the university is located?",
+        "Is the city biking and walking friendly for transportation?"
+      ]
+    }
+  ]
+}
+
